@@ -12,3 +12,4 @@ export * from "./response-store.js"
 // via "./contract.js".
 export * from "./fixture/dataset.js"
 export * from "./fixture/fixture-market-data.js"
+export * from "./assetfeed/crowd-data.js"
